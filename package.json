@@ -1,0 +1,19 @@
+{
+  "name": "micro-frontend",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "shared"
+  ],
+  "scripts": {
+    "dev:shell": "npm run dev --workspace=apps/shell",
+    "dev:carts": "npm run dev --workspace=apps/carts",
+    "dev:products": "npm run dev --workspace=apps/products",
+    "dev:all": "concurrently --names \"SHELL,CARTS,PRODUCTS\" \"npm run dev --workspace=apps/shell\" \"npm run dev --workspace=apps/carts\" \"npm run dev --workspace=apps/products\""
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "concurrently": "^10.1.0"
+  }
+}

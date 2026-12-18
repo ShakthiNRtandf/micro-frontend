@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/usr/local/bin/node /Users/Shakthi.NaarayananR@informa.com/Library/CloudStorage/OneDrive-Informaplc/Documents/git/micro-frontend/apps/products/node_modules/typescript/bin/tsc --project /Users/Shakthi.NaarayananR@informa.com/Library/CloudStorage/OneDrive-Informaplc/Documents/git/micro-frontend/apps/products/node_modules/.federation/tsconfig.32700732b3b33e0d04c8b64600c3870e.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "/usr/local/bin/node /Users/Shakthi.NaarayananR@informa.com/Library/CloudStorage/OneDrive-Informaplc/Documents/git/micro-frontend/apps/products/node_modules/typescript/bin/tsc --project /Users/Shakthi.NaarayananR@informa.com/Library/CloudStorage/OneDrive-Informaplc/Documents/git/micro-frontend/apps/products/node_modules/.federation/tsconfig.32700732b3b33e0d04c8b64600c3870e.json"
+    },
+    "timestamp": 1797605246981
+  }
+}
